@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="554a3b34-cab7-495f-9208-c813baf8d5f8" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/music_recognize/yolov5" beforeDir="false" afterPath="$PROJECT_DIR$/music_recognize/yolov5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music_recognize/yolov5/detect.py" beforeDir="false" afterPath="$PROJECT_DIR$/music_recognize/yolov5/detect.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music_recognize/yolov5/train.py" beforeDir="false" afterPath="$PROJECT_DIR$/music_recognize/yolov5/train.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "git-widget-placeholder": "main",
+    "node.js.selected.package.tslint": "(autodetect)"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+</project>
